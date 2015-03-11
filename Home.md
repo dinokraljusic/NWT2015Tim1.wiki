@@ -6,6 +6,7 @@ Admin korisnik ima sva prava upravljanja aplikacijom i bazom podataka.
 
 Korisnik ima mogucnost prijave i registracije na site sa unosom svih required polja za prijavu kao sto su: naziv restorana, adresa, vlasnik, slike, meni i ponuda, kao i dodatne informacije. Korisnici ce imati mogucnost logina na site putem login page-a gdje ce unijeti svoj username i password.
 
+
 Moduli: 
 
 1. System module
