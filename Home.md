@@ -1,13 +1,13 @@
 # MODULI
 ## Sistemski modul
-Sistemski modul ukljucuje:
+Sistemski modul uključuje:
  1. Bazu podataka sa admin pravima za upravljanje
  2. Korisnike sa mogućnošću registracije i postavljanja svoje ponude na site,
  3. Admin korisnike koji upravljaju stranicom,
  4. Guest korisnike koji koriste usluge stranice. 
 
 ##   Registracija i login 
-Guest korisnik prilikom rezervacije ili narudzbe jela mora da izvrsi registraciju. Podaci obavezni za unos su:
+Guest korisnik prilikom rezervacije ili narudžbe jela mora da izvrši registraciju. Podaci obavezni za unos su:
   1. Ime
   2. Prezime
   3. Email
@@ -15,11 +15,11 @@ Guest korisnik prilikom rezervacije ili narudzbe jela mora da izvrsi registracij
   5. Telefon
   6. Username
   7. Password
-Nakon što se korisnik uspješno registruje, sistem će automatski poslati email poruku na njegovu email adresu. Kako bi aktivirao svoj korisnički nalog, korisnik mora kliknuti na link koju mu je prosljeđen.
+Nakon što se korisnik uspješno registruje, sistem će automatski poslati email poruku na njegovu email adresu. Kako bi aktivirao svoj korisnički nalog, korisnik mora kliknuti na link koju mu je proslijeđen.
 
 ##  Admin modul
 Admin korisnik ima sva prava upravljanja aplikacijom i bazom podataka. Ovaj modul ima sljedeće karakteristike:
-  1. Omogućavanje prijavu korisnika na sistem
+  1. Omogućavanje prijave korisnika na sistem
   2. Ukoliko se radi o novom korisniku koji do sada nije koristio aplikaciju potrebno je omogućiti njegovu     registraciju
   
 ##  Korisnički modul
