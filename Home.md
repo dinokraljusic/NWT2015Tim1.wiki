@@ -31,8 +31,8 @@ Korisnik sistema ima sljedeće mogućnosti:
    5. Uvid u restorane sa najvećom ocjenom
    6. Ocjenjivanje restorana
    7. Pregled menija
-   8. Online naručivanje hrane
-   9. Nakon odabira željenih proizvoda, korisnik će potvrditi adresu narudžbe, te zaključiti narudžbu.
+   8. Online rezervacija stolova
+   9. Dodavanje vlastitog restorana 
 
 ##  Feed modul
 Svi korisnici imaju pristup feedu na naslovnoj strani koji prikazuje slijedeće:
@@ -40,10 +40,10 @@ Svi korisnici imaju pristup feedu na naslovnoj strani koji prikazuje slijedeće:
   2. Top jela (sa najvišom ocjenom)
 
 ##  Online rezervacije
-  1. Logirani korisnici će imati mogućnost online naručivanje hrane
-  2. Korisnik će da iz ponude odabere željene proizvode
-  3. Svaki proizvod koji se doda u korpu količina će defaultno biti 1. Korisnik može povećavati ili smanjivati količinu. 
-  4. Nakon odabira željenih proizvoda, korisnik će potvrditi adresu narudžbe, te zaključiti narudžbu.
+  1. Logirani korisnici će imati mogućnost rezervisanja stolova.
+  2. Korisnik će imati uvid u raspoloživi broj stolova za rezervisanje, te unosi broj osoba i vrijeme.
+  3. U slučaju da korisnik unese veći broj od maksimalno raspoloživih mjesta za sjedenje, treba izbaciti određeno upozorenje. 
+  4. Nakon uspješne rezervacije ispisat će se poruka.
 
 ##  Pretraga
 Modul za pretraživanje je dostupan svim korisnicima. Pretraga se može izvršavati po sljedećim stavkama:
