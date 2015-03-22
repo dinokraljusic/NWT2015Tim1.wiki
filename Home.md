@@ -57,5 +57,5 @@ Modul za glasanje je omogućen isključivo za logirane korisnike, i pruža im sl
   1. Ocjenjivanje restorana ili jela sa ocjenom u rasponu 1-5
   2. Poništavanje li editovanje date ocjene
 
-Ne registrovani korisnici će moći vidjeti prosječnu ocjenu koja se odnosi na restoran ili jelo.
+Neregistrovani korisnici će moći vidjeti prosječnu ocjenu koja se odnosi na restoran ili jelo.
 
