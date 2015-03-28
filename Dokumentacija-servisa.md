@@ -2,7 +2,7 @@
 
 http://localhost:3000/api/users/ - URI
 
-POST http://localhost:3000/api/users/ dodavanje novog korisnika potrebni parametri email, password, password_confirmation, name, lastname, username. Primjer:  
+POST http://localhost:3000/api/users/ dodavanje novog korisnika. Potrebni parametri email, password, password_confirmation, name, lastname, username. Primjer:  
 
 _{"user": {_
   _"email" : "test@test.ba", "password":"password1234", "password_confirmation" : "password1234", "name":"Test", "lastname":"Testic", "username":"test" _
@@ -19,10 +19,9 @@ DELETE http://localhost:3000/api/users/[id] brisanje korisnika sa zadanim id-om
 
 http://127.0.0.1:3000//api/restaurant/ - URI
 
-POST http://127.0.0.1:3000//api/restaurant/ dodavanje novog korisnika potrebni parametri email, password, password_confirmation, name, lastname, username. Primjer:  
+POST http://127.0.0.1:3000//api/restaurant/ dodavanje novog restorana. Potrebni parametri name, address, user_id.
 
-
-GET http:/127.0.0.1:3000/api/restaurant/[id] prikaz korisnika sa zadanim id-om
+GET http://127.0.0.1:3000/api/restaurant/[id] prikaz korisnika sa zadanim id-om
 
 PUT http://127.0.0.1:3000/api/restaurant/[id] update korisnika sa zadanim id-om (isti parametri kao i za CREATE)
 
