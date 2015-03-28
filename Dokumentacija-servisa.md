@@ -5,8 +5,7 @@ http://localhost:3000/api/users/ - URI
 POST http://localhost:3000/api/users/ dodavanje novog korisnika. Potrebni parametri email, password, password_confirmation, name, lastname, username. Primjer:  
 
 _{"user": {_
-  _"email" : "test@test.ba", "password":"password1234", "password_confirmation" : "password1234", "name":"Test", "lastname":"Testic", "username":"test" _
-_}}_
+  _"email" : "test@test.ba", "password":"password1234", "password_confirmation" : "password1234", "name":"Test", "lastname":"Testic", "username":"test"}}_
 
 GET http://localhost:3000/api/users/{id} prikaz korisnika sa zadanim id-om
 
