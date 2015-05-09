@@ -57,3 +57,7 @@ http://nwt1.cf/api/rating  - URI
 POST http://nwt1.cf/api/rating  dodavanje nove ocjene. Potrebni parametri user_id, restaurant_id, rate
 
 GET http://nwt1.cf/api/rating/{id} prikaz ocjene sa zadanim id-om
+
+# Ostalo
+
+GET http://nwt1.cf/api/users/{id}/rating  dobavlja sve ocjene korisnika sa datim id-om.
